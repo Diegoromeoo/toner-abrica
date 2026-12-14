@@ -1,5 +1,6 @@
 import { Hero } from "@/components/Hero";
 import { ServicesMarquee } from "@/components/ServicesMarquee";
+import { OfficialDistributor } from "@/components/OfficialDistributor";
 import { CategoryPillars } from "@/components/CategoryPillars";
 import { Features } from "@/components/Features";
 import { ProductCatalog } from "@/components/ProductCatalog";
@@ -14,6 +15,7 @@ export default function HomePage() {
     <>
       <Hero />
       <ServicesMarquee />
+      <OfficialDistributor />
       <CategoryPillars />
       <Features />
       <ProductCatalog />
